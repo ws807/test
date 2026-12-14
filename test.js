@@ -1,5 +1,6 @@
 import c from 'aaa';
 import d from 'ddd';
+improt e from 'eee';
 
 import b from 'bbb';
 
